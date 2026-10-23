@@ -1,0 +1,3 @@
+# Branch-specific docs: keep this branch's version when merging DEVSPACE-TEMPLATE
+README.md merge=ours
+CLAUDE.md merge=ours
