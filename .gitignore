@@ -123,3 +123,5 @@ InitTestScene*.unity*
 /DEVSPACE/Builds/
 *.apk
 *.aab
+# Unity CLI / Pipeline per-machine editor bridge state
+/DEVSPACE/ProjectSettings/Packages/com.unity.pipeline/

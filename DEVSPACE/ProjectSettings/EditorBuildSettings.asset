@@ -6,10 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/PKTemplate/Scenes/TestScene.unity
+    guid: ef07941956c3c4a5ca8025a357a0965e
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 28f1b88a9a1834626b0336cb4e6fe641, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 53df87a5a197d4330be1ca55fb2d3899, type: 2}
   m_UseUCBPForAssetBundles: 0
