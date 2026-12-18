@@ -1,0 +1,46 @@
+lobby_welcome	Morning! A customer's car has a flat on the front left, and you're changing it today. First, a quick warm up on the stand: pick up the spanner, press the red button, and twist the knob.
+s_hazards	Hazards on, so everyone knows this car is being worked on. Press the red triangle button on the dashboard.
+s_handbrake	Handbrake on. A car that rolls off a jack is how people get hurt. Grab the lever beside your seat and pull it right up.
+s_chock	Chock the back tyre on the far side, diagonally opposite the flat one. Push the yellow chock right up against the tyre.
+m_chock_wrong	That's the same side. Diagonal, so the car can't pivot.
+s_inspect	Have a look at the front left tyre. See the nail in the tread? Always confirm the damage before you start.
+m_order	Not yet. Finish the step on your hand panel first.
+s_pickwrench	Grab the wheel spanner from the cart. Check the socket size. These nuts need the twenty-one.
+m_wrongsocket	That socket is the wrong size. It'll round the nut. Use the twenty-one.
+s_crack	Push the twenty-one onto a nut and turn it anticlockwise: left arm down, right arm up. Use both hands until it gives, then about one more turn. Just loosen them, don't take them off yet, while the tyre is on the ground.
+m_spin	The wheel's in the air, it'll just spin. Crack them while it's on the ground.
+s_jackpos	Roll the jack under the car. The round lifting pad goes under the metal notch, just behind the front wheel.
+s_raise	Valve closed, then pump the handle up and down. Smooth strokes, until the tyre clears the ground.
+m_valve_open	Nothing's happening? Check the release valve is closed.
+s_removenuts	Now spin the nuts off. They'll come off in the socket. Keep them in the tray, not on the floor.
+s_removewheel	It's heavier than it looks. Two hands, and lay it flat, face up, in the ring so it can't roll.
+m_twohands	Both hands on that one.
+s_fitspare	Bring the spare. Lift it square to the hub, line the holes up with the studs, and push it home.
+s_handstart	Start every nut by hand. Hold it square on a stud and twist clockwise. If it fights you, it's crooked. Back it off and try again.
+s_snug	Tighten them lightly with the spanner, turning clockwise. Follow the numbers, across the wheel, not round in a circle.
+m_star	Star pattern. Skip one each time.
+s_lower	Now let the car down. Turn the release valve anticlockwise, slowly.
+s_torque	Torque wrench, set to one hundred and three. Pull smoothly until it clicks, then stop. Star pattern again.
+m_overtorque	You went past the click. That stretches the stud.
+m_wrongtool	Torque wrench only, for the final tightening.
+s_stow	Put the torque wrench back on the cart. A tidy bay is a safe bay.
+ack_good	Good.
+ack_thatsit	That's it.
+ack_clean	Nice and clean.
+hint_idle	Take your time. Look for the highlighted part.
+r_pass	Clean job. That's exactly how I'd want it done on a customer's car.
+r_notes	Good job. Watch the mistakes I flagged next time.
+r_fail	Let's go again. Safety steps are the one thing we can't get wrong.
+lobby_easy	Easy mode. First time? No problem. I'll show you every move, one step at a time.
+lobby_medium	Medium mode. Real tools, real feel, and I'll help out if you get stuck.
+lobby_hard	Hard mode. Just like the real bay. Real torque, nothing glowing. Show me what you've got.
+s_opendoor	First, let's get in the car. Pull the driver's door handle to open it.
+s_getin	Good. Now sit in the driver's seat. Point at the seat and press the trigger.
+s_getout	The car is safe. Now step out. Pull the door handle beside you.
+s_closedoor	Close the door so it's out of your way. Push it shut, or use the handle.
+m_jackpoint	Stop. That's not the jack point. Let it down and move the jack under the notch behind the wheel.
+m_lowerfast	Easy on the valve! Open it slowly, or the car drops.
+m_crossthread	That nut's cross-threaded. Back it off and start it again, nice and square.
+m_droppednut	Careful, you dropped a nut. Keep them in the tray.
+m_wheelupright	Lay the wheel down flat. Standing up, it can roll away.
+lobby_ready	Nice, you've got the moves. Now pick a mode on the board.

@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4eda647b262f40c99e01de3a17dd991, type: 3}
+  m_Name: MistakeCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::MistakeCatalog
+  m_Entries:
+  - m_Type: 0
+    m_Category: 1
+    m_Title: Step done out of order
+    m_Why: A wheel change follows a fixed order so the car is safe before anyone
+      works on it. Jumping ahead is how steps get missed.
+    m_Fix: Finish the step shown on your hand panel first.
+    m_Line:
+      clip: {fileID: 8300000, guid: 61a5651ea85724ca08406091acc2e0f4, type: 3}
+      text: Hold on. Do the steps in order. Safety first.
+      gesture: 3
+  - m_Type: 1
+    m_Category: 0
+    m_Title: Chock on the wrong wheel
+    m_Why: A chock on the same side lets the car pivot and roll off the jack.
+    m_Fix: 'Chock the wheel diagonally opposite the one you lift: lifting front-left,
+      chock rear-right.'
+    m_Line:
+      clip: {fileID: 8300000, guid: 308a9bd20b23e42f892613a17b1b0de2, type: 3}
+      text: That's the same side. Diagonal, so the car can't pivot.
+      gesture: 3
+  - m_Type: 2
+    m_Category: 2
+    m_Title: Wrong socket size
+    m_Why: An oversize socket slips and rounds the nut's corners; after that nothing
+      will grip it.
+    m_Fix: Check the size first. These wheel nuts are 21 mm.
+    m_Line:
+      clip: {fileID: 8300000, guid: e6020eaf2a3ae412b8a9842be90ad021, type: 3}
+      text: That socket is the wrong size. It'll round the nut. Use the twenty-one.
+      gesture: 3
+  - m_Type: 3
+    m_Category: 1
+    m_Title: Tried to loosen with the wheel in the air
+    m_Why: A raised wheel just spins, and the force can rock the car on the jack.
+    m_Fix: Crack every nut loose while the tyre is still on the ground, then jack
+      it up.
+    m_Line:
+      clip: {fileID: 8300000, guid: d05ebbe65f27347a3a4fcc8b8a24a78e, type: 3}
+      text: The wheel's in the air, it'll just spin. Crack them while it's on the
+        ground.
+      gesture: 3
+  - m_Type: 4
+    m_Category: 0
+    m_Title: Jacked on the wrong spot
+    m_Why: The floor pan and sill crumple away from the reinforced jack point, and
+      the car can slip off.
+    m_Fix: Put the saddle under the jack point notch just behind the front wheel.
+    m_Line:
+      clip: {fileID: 8300000, guid: e56976d54044544a6995a65f25b518f8, type: 3}
+      text: Stop. That's not the jack point. Let it down and move the jack under
+        the notch behind the wheel.
+      gesture: 3
+  - m_Type: 5
+    m_Category: 3
+    m_Title: Pumped with the release valve open
+    m_Why: With the valve open the oil just flows back; the jack never lifts.
+    m_Fix: Close the release valve (clockwise) before you pump.
+    m_Line:
+      clip: {fileID: 8300000, guid: aff8f16b0673d4ac490412ea814a3ffc, type: 3}
+      text: Nothing's happening? Check the release valve is closed.
+      gesture: 3
+  - m_Type: 6
+    m_Category: 0
+    m_Title: Let the car down too fast
+    m_Why: A sudden drop can slip the car off the jack or catch a hand or foot underneath.
+    m_Fix: Open the valve a little at a time and let the car come down slowly.
+    m_Line:
+      clip: {fileID: 8300000, guid: 94141a19aa0ae434496cb1b0027ff423, type: 3}
+      text: Easy on the valve! Open it slowly, or the car drops.
+      gesture: 3
+  - m_Type: 7
+    m_Category: 3
+    m_Title: Lifted the wheel one-handed
+    m_Why: A wheel weighs about 18 kg; one hand loses control and it lands on a foot
+      or the brake disc.
+    m_Fix: Grip the tyre with both hands, at 3 and 9 o'clock.
+    m_Line:
+      clip: {fileID: 8300000, guid: 906edcc8c073040ba96eb77e08ba07cd, type: 3}
+      text: Both hands on that one.
+      gesture: 3
+  - m_Type: 8
+    m_Category: 0
+    m_Title: Left the wheel standing up
+    m_Why: A standing wheel can roll away or fall on someone.
+    m_Fix: Always lay a removed wheel down flat.
+    m_Line:
+      clip: {fileID: 8300000, guid: 7eb4cd5164c0743e2824bf404ed0f915, type: 3}
+      text: Lay the wheel down flat. Standing up, it can roll away.
+      gesture: 3
+  - m_Type: 9
+    m_Category: 3
+    m_Title: Dropped a wheel nut
+    m_Why: Nuts that hit the floor roll away, get lost or pick up grit in the thread.
+    m_Fix: Catch each nut as it comes off and put it in the tray.
+    m_Line:
+      clip: {fileID: 8300000, guid: fe999fd2853794e25873fcc109d9162b, type: 3}
+      text: Careful, you dropped a nut. Keep them in the tray.
+      gesture: 3
+  - m_Type: 10
+    m_Category: 3
+    m_Title: Cross-threaded a nut
+    m_Why: A crooked start strips the thread; the nut never clamps properly and the
+      wheel can work loose.
+    m_Fix: Hold the nut square to the stud and start it by hand; it should spin on
+      easily.
+    m_Line:
+      clip: {fileID: 8300000, guid: a3c4eccb74cdb4013bad284db6f74dfd, type: 3}
+      text: That nut's cross-threaded. Back it off and start it again, nice and square.
+      gesture: 3
+  - m_Type: 11
+    m_Category: 3
+    m_Title: Not in a star pattern
+    m_Why: Going round in a circle pulls the wheel on unevenly; it can warp the brake
+      disc or work loose.
+    m_Fix: 'Tighten across the wheel, skipping one each time: 1, 3, 5, 2, 4.'
+    m_Line:
+      clip: {fileID: 8300000, guid: 479954efeb4834873946a4cba3d6d6e8, type: 3}
+      text: Star pattern. Skip one each time.
+      gesture: 3
+  - m_Type: 12
+    m_Category: 2
+    m_Title: Final tightening without the torque wrench
+    m_Why: 'By feel you can''t tell 60 from 160 Nm: too loose and the wheel can come
+      off, too tight and the stud stretches.'
+    m_Fix: Snug with the spanner, then do the final tightening with the torque wrench.
+    m_Line:
+      clip: {fileID: 8300000, guid: 242cd8e4075d342469499b3648c087b3, type: 3}
+      text: Torque wrench only, for the final tightening.
+      gesture: 3
+  - m_Type: 13
+    m_Category: 3
+    m_Title: Over-tightened past the click
+    m_Why: Pulling on past the click overloads the stud; it can stretch and later
+      snap.
+    m_Fix: Pull smoothly and stop the moment it clicks.
+    m_Line:
+      clip: {fileID: 8300000, guid: 75fe72b13ab6043149c28cd08ac8ada4, type: 3}
+      text: You went past the click. That stretches the stud.
+      gesture: 3

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ce2d1b05b06440a59af7ab1b0e73514, type: 3}
+  m_Name: Difficulty_Easy
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultySettings
+  m_Mode: 0
+  m_Title: Easy
+  m_Description: Never changed a tyre? Ravi shows you every move. The part to use
+    glows, arrows show the motion, tools slide into place and you can't get stuck.
+  m_HighlightAtStart: 1
+  m_MotionHintAtStart: 1
+  m_TrainerIntroductions: 1
+  m_IdleHintDelay: 12
+  m_ShowNutOrder: 1
+  m_HandStrength: 3.5
+  m_AlignmentTolerance: 60
+  m_CaptureDistance: 0.08
+  m_PlacementSnap: 0.35
+  m_AutoRunNuts: 1
+  m_TurnAssist: 1
+  m_Scored: 0
+  m_HintCost: 0
+  m_PassScore: 0

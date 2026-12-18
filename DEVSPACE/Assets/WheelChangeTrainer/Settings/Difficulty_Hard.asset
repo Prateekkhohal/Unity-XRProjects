@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ce2d1b05b06440a59af7ab1b0e73514, type: 3}
+  m_Name: Difficulty_Hard
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultySettings
+  m_Mode: 2
+  m_Title: Hard
+  m_Description: 'Like a real service bay: real torque and weight, nothing glows,
+    no prompts. Scored, hints cost 5 points.'
+  m_HighlightAtStart: 0
+  m_MotionHintAtStart: 0
+  m_TrainerIntroductions: 0
+  m_IdleHintDelay: 30
+  m_ShowNutOrder: 0
+  m_HandStrength: 1
+  m_AlignmentTolerance: 12
+  m_CaptureDistance: 0.012
+  m_PlacementSnap: 0
+  m_AutoRunNuts: 0
+  m_TurnAssist: 0
+  m_Scored: 1
+  m_HintCost: 5
+  m_PassScore: 80

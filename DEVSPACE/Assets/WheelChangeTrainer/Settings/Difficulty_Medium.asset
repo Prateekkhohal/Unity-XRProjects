@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ce2d1b05b06440a59af7ab1b0e73514, type: 3}
+  m_Name: Difficulty_Medium
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultySettings
+  m_Mode: 1
+  m_Title: Medium
+  m_Description: Real tools with a helping hand. The part to use glows; if you stall,
+    Ravi shows you the motion. Scored, hints cost 3 points.
+  m_HighlightAtStart: 1
+  m_MotionHintAtStart: 0
+  m_TrainerIntroductions: 1
+  m_IdleHintDelay: 20
+  m_ShowNutOrder: 1
+  m_HandStrength: 1.8
+  m_AlignmentTolerance: 40
+  m_CaptureDistance: 0.05
+  m_PlacementSnap: 0.25
+  m_AutoRunNuts: 0
+  m_TurnAssist: 1
+  m_Scored: 1
+  m_HintCost: 3
+  m_PassScore: 70
